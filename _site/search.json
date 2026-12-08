@@ -1,0 +1,219 @@
+[
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Data Visualization Project",
+    "section": "",
+    "text": "Data Visualization Team Project \nPatterns and Impacts of Instagram Usage \nShea Rose \nEmeline McDaniel \nAlex Espey \nDamir Ashinov \nData Set: \nThe data set our team used was found on Kaggle. Titled “Social Media User Analysis”, it focused solely on data collected from Instagram users. There was about 1.5 million users that were examined. We used this specific data set to analyze trends and patterns that different users exhibited from 2010-2025. \n\nTime series graph \n\nQuestion:  \nIs there a correlation between average number of steps taken by Instagram users over time? \n\nOur team chose this question because we were aware that Instagram users have increased dramatically since its creation in 2010. We wanted to investigate whether the rise in social media engagement has increased or decreased physical activity among its users. \n\nExcel:  \n\nExcel was used to create a time series plot to display the average number of steps recorded from Instagram users per year since the app’s creation in 2010 to 2025. Despite the user base growing rapidly, the time series plot did not display a linear trend. There is volatility to be seen but it is insignificant with the changes ranging 50-100 steps between every year. This led us to conclude that Instagram’s massive growth rate has not impacted the physical activity of its users. \n\nPower point:  \n\n\nScatter Plot \n\nQuestion:  \nIs there a correlation between self-reported happiness and self-perceived stress levels among Instagram users? \n\nOur team found this question interesting to answer because happiness and stress are two fundamental parts of mental health. The data set allowed us to see if Instagram made an impact on overall quality of life. \n\nExcel: \n\nExcel was utilized to create a scatter plot to show the relationship (if there was one) between self-reported happniess and self perceived stress levels. The scatter plot data along with the trend line showed that there was little relationship between the two being correlated. Which led us to conclude that stress and happiness are two unlinked aspects of mental health in relation to Instagram usage. \n\nPower Point: \n\n\nHistogram \n\nQuestion:  \nWhat is the statistical distribution of Body Mass Index (BMI) among Instagram users? \n\nThis question was interesting to us because this distribution could be used to make marketing decisions. Since Instagram is a Meta company, they can use the distribution when developing new products such as fitness trackers and smart glasses. They can better make their products for a wider range of body types. \n\nExcel: \n\nWe decided to develop a histogram for this question and used excel to make the visual. We started with a copy of our Body mass index column and inserted the histogram. From here we changed the color for the bars and adjusted the bin width for an easier interpretation of the visual. We also removed the border for easier insertion into the power point. After the visual was put onto the slide, we then added axis titles and grouped them with the visual. \n\nPowerPoint: \n\nBar Chart \n\nQuestion:  \nDo Individuals with more flexible schedules (such as students or part-time workers) tend to show higher social media interaction?   \n\nThis question was interesting to us because we wanted to see if a person’s job affected how much time they spend on social media per day. We wanted to see the amount of time people spend watching Instagram Reels per day. \n\nExcel:  \n\nExcel was used to make this graph. We got the data for the number of minutes each user spends on Instagram Reels per day. We also got their employment status and put the data into a pivot table. Then we made the graph. \n\nPower Point:"
+  },
+  {
+    "objectID": "posts/golf-score-predictor/golf-score-predictor.html",
+    "href": "posts/golf-score-predictor/golf-score-predictor.html",
+    "title": "Golf Score Predictor Using Machine Learning",
+    "section": "",
+    "text": "Alex Espey\nShea Rose\nCaitlin Bradley\n\n\n\n\n\nTeam GitHub Repository: https://github.com/1269INEG22203/1269_22203_FinalProject_Team-08\n\n\n\n\nThe Golf Score Predictor is a machine learning application designed to estimate a golfer’s score on a selected golf course. The application combines golfer performance statistics with course difficulty information to generate a personalized score prediction. Users enter their golf statistics, select a course from a searchable dropdown menu, and receive a predicted score through a web-based interface.\nThe project was developed using Java and Vaadin for the user interface, Tablesaw for data processing, and the SMILE machine learning library for predictive modeling. The prediction model was trained using PGA Tour player statistics and course performance metrics collected from professional golf tournaments.\nFrom an Industrial Engineering perspective, this project demonstrates the use of predictive analytics and data-driven decision making to estimate future performance using historical data.\n\n\n\n\nJava Programming\nObject-Oriented Design\nMachine Learning\nRandom Forest Regression\nData Cleaning and Preparation\nData Analytics\nTablesaw\nSMILE Machine Learning Library\nVaadin Web Development\nGitHub Version Control\nTeam Software Development"
+  },
+  {
+    "objectID": "posts/golf-score-predictor/golf-score-predictor.html#team-members",
+    "href": "posts/golf-score-predictor/golf-score-predictor.html#team-members",
+    "title": "Golf Score Predictor Using Machine Learning",
+    "section": "",
+    "text": "Alex Espey\nShea Rose\nCaitlin Bradley"
+  },
+  {
+    "objectID": "posts/golf-score-predictor/golf-score-predictor.html#project-resources",
+    "href": "posts/golf-score-predictor/golf-score-predictor.html#project-resources",
+    "title": "Golf Score Predictor Using Machine Learning",
+    "section": "",
+    "text": "Team GitHub Repository: https://github.com/1269INEG22203/1269_22203_FinalProject_Team-08"
+  },
+  {
+    "objectID": "posts/golf-score-predictor/golf-score-predictor.html#project-overview",
+    "href": "posts/golf-score-predictor/golf-score-predictor.html#project-overview",
+    "title": "Golf Score Predictor Using Machine Learning",
+    "section": "",
+    "text": "The Golf Score Predictor is a machine learning application designed to estimate a golfer’s score on a selected golf course. The application combines golfer performance statistics with course difficulty information to generate a personalized score prediction. Users enter their golf statistics, select a course from a searchable dropdown menu, and receive a predicted score through a web-based interface.\nThe project was developed using Java and Vaadin for the user interface, Tablesaw for data processing, and the SMILE machine learning library for predictive modeling. The prediction model was trained using PGA Tour player statistics and course performance metrics collected from professional golf tournaments.\nFrom an Industrial Engineering perspective, this project demonstrates the use of predictive analytics and data-driven decision making to estimate future performance using historical data."
+  },
+  {
+    "objectID": "posts/golf-score-predictor/golf-score-predictor.html#skills-used",
+    "href": "posts/golf-score-predictor/golf-score-predictor.html#skills-used",
+    "title": "Golf Score Predictor Using Machine Learning",
+    "section": "",
+    "text": "Java Programming\nObject-Oriented Design\nMachine Learning\nRandom Forest Regression\nData Cleaning and Preparation\nData Analytics\nTablesaw\nSMILE Machine Learning Library\nVaadin Web Development\nGitHub Version Control\nTeam Software Development"
+  },
+  {
+    "objectID": "posts/golf-score-predictor/golf-score-predictor.html#random-forest-prediction-model",
+    "href": "posts/golf-score-predictor/golf-score-predictor.html#random-forest-prediction-model",
+    "title": "Golf Score Predictor Using Machine Learning",
+    "section": "Random Forest Prediction Model",
+    "text": "Random Forest Prediction Model\nThe core functionality of the application is a Random Forest regression model developed using the SMILE machine learning library. The model was trained using PGA Tour player statistics and course difficulty data in order to predict expected golf scores."
+  },
+  {
+    "objectID": "posts/golf-score-predictor/golf-score-predictor.html#interactive-vaadin-user-interface",
+    "href": "posts/golf-score-predictor/golf-score-predictor.html#interactive-vaadin-user-interface",
+    "title": "Golf Score Predictor Using Machine Learning",
+    "section": "Interactive Vaadin User Interface",
+    "text": "Interactive Vaadin User Interface\nA web-based interface was developed using Vaadin. Users can enter golf statistics through input fields and select a course using a searchable dropdown menu. Predictions are generated instantly through a button click."
+  },
+  {
+    "objectID": "posts/golf-score-predictor/golf-score-predictor.html#course-selection-system",
+    "href": "posts/golf-score-predictor/golf-score-predictor.html#course-selection-system",
+    "title": "Golf Score Predictor Using Machine Learning",
+    "section": "Course Selection System",
+    "text": "Course Selection System\nA separate course dataset was created and processed to provide course-specific information automatically when a user selects a course. This allows the machine learning model to account for differences in course difficulty without requiring users to manually enter course statistics."
+  },
+  {
+    "objectID": "posts/golf-score-predictor/golf-score-predictor.html#handicap-adjustment",
+    "href": "posts/golf-score-predictor/golf-score-predictor.html#handicap-adjustment",
+    "title": "Golf Score Predictor Using Machine Learning",
+    "section": "Handicap Adjustment",
+    "text": "Handicap Adjustment\nBecause the training data was based on PGA Tour golfers, a handicap adjustment was incorporated into the final prediction process. This helps make score estimates more realistic for recreational golfers and improves the usefulness of the application."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Alex Espey",
+    "section": "",
+    "text": "I am Alex Espey, an Industrial Engineering student at the University of Arkansas with interests in machine learning, data analytics, optimization, and software development. Throughout my coursework I have developed experience using Java, predictive modeling, operations research techniques, and data-driven decision making to solve real-world problems.\nThis portfolio highlights projects that demonstrate my technical skills, engineering mindset, and experience working both independently and in collaborative software development environments."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Alex Espey",
+    "section": "",
+    "text": "I am Alex Espey, an Industrial Engineering student at the University of Arkansas with interests in machine learning, data analytics, optimization, and software development. Throughout my coursework I have developed experience using Java, predictive modeling, operations research techniques, and data-driven decision making to solve real-world problems.\nThis portfolio highlights projects that demonstrate my technical skills, engineering mindset, and experience working both independently and in collaborative software development environments."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Alex Espey",
+    "section": "Education",
+    "text": "Education\nUniversity of Arkansas\nBachelor of Science in Industrial Engineering\nExpected Graduation: 2029"
+  },
+  {
+    "objectID": "index.html#technical-interests",
+    "href": "index.html#technical-interests",
+    "title": "Alex Espey",
+    "section": "Technical Interests",
+    "text": "Technical Interests\n\nMachine Learning\nData Analytics\nOperations Research\nOptimization\nSoftware Development\nPredictive Modeling"
+  },
+  {
+    "objectID": "index.html#technical-skills",
+    "href": "index.html#technical-skills",
+    "title": "Alex Espey",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\nJava\nPython\nGit & GitHub\nVaadin\nTablesaw\nSMILE Machine Learning Library\nMicrosoft Excel\nGoogle OR-Tools"
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Alex Espey",
+    "section": "Featured Projects",
+    "text": "Featured Projects\n\nGolf Score Predictor Using Machine Learning\nOptimizing Competitive Fairness in SEC Football\nData Analytics and Operations Research Applications"
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html",
+    "href": "posts/SEC-project/SEC-project.html",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "",
+    "text": "Course: INEG 26103 – Introduction to Operations Research\nUniversity: University of Arkansas\nProject Partner: Owen Schock\n\n\n\nThis project explored whether mathematical optimization could improve competitive fairness in SEC football scheduling. With the SEC expanding to sixteen teams and adopting a nine-game conference schedule, differences in opponent strength and game location create substantial variation in schedule difficulty across teams. Our goal was to develop a four-year scheduling model for the 2026–2029 seasons that minimized these differences while respecting the scheduling requirements established by the SEC.\nThe project combined predictive modeling, operations research, statistical analysis, and mixed-integer optimization. Historical college football data was used to forecast team strength ratings, which then served as inputs to an optimization model that generated alternative conference scheduling structures."
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#course-information",
+    "href": "posts/SEC-project/SEC-project.html#course-information",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "",
+    "text": "Course: INEG 26103 – Introduction to Operations Research\nUniversity: University of Arkansas\nProject Partner: Owen Schock"
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#project-overview",
+    "href": "posts/SEC-project/SEC-project.html#project-overview",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "",
+    "text": "This project explored whether mathematical optimization could improve competitive fairness in SEC football scheduling. With the SEC expanding to sixteen teams and adopting a nine-game conference schedule, differences in opponent strength and game location create substantial variation in schedule difficulty across teams. Our goal was to develop a four-year scheduling model for the 2026–2029 seasons that minimized these differences while respecting the scheduling requirements established by the SEC.\nThe project combined predictive modeling, operations research, statistical analysis, and mixed-integer optimization. Historical college football data was used to forecast team strength ratings, which then served as inputs to an optimization model that generated alternative conference scheduling structures."
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#operations-research",
+    "href": "posts/SEC-project/SEC-project.html#operations-research",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "Operations Research",
+    "text": "Operations Research\n\nMixed-Integer Linear Programming\nMathematical Optimization\nConstraint Modeling\nSensitivity Analysis"
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#programming-and-software",
+    "href": "posts/SEC-project/SEC-project.html#programming-and-software",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "Programming and Software",
+    "text": "Programming and Software\n\nPython\nAMPL\nIBM CPLEX\nGoogle Colab\nGitHub"
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#data-science",
+    "href": "posts/SEC-project/SEC-project.html#data-science",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "Data Science",
+    "text": "Data Science\n\nRidge Regression\nRandom Forest Analysis\nPredictive Modeling\nFeature Engineering\nData Cleaning"
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#engineering-skills",
+    "href": "posts/SEC-project/SEC-project.html#engineering-skills",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "Engineering Skills",
+    "text": "Engineering Skills\n\nSystems Modeling\nQuantitative Decision Making\nForecasting\nOptimization Under Constraints\nTechnical Documentation"
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#defining-the-problem",
+    "href": "posts/SEC-project/SEC-project.html#defining-the-problem",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "Defining the Problem",
+    "text": "Defining the Problem\nWe began by examining how conference scheduling impacts competitive fairness within the SEC. Although each team plays the same number of conference games, schedules are not equally difficult because opponent quality varies significantly across the conference. The objective of our project was to minimize the difference between the most difficult and least difficult projected schedules over a four-year scheduling cycle."
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#building-the-forecasting-model",
+    "href": "posts/SEC-project/SEC-project.html#building-the-forecasting-model",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "Building the Forecasting Model",
+    "text": "Building the Forecasting Model\nBefore optimization could occur, future team strength ratings had to be estimated. Historical data from the CollegeFootballData API was collected and cleaned using Python. Several forecasting approaches were evaluated, including baseline models, linear regression, ridge regression, and random forests. After testing model performance using out-of-sample validation, ridge regression was selected because it produced the most accurate forecasts."
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#constructing-the-optimization-model",
+    "href": "posts/SEC-project/SEC-project.html#constructing-the-optimization-model",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "Constructing the Optimization Model",
+    "text": "Constructing the Optimization Model\nUsing the projected team strength ratings, we formulated a mixed-integer linear programming model in AMPL and solved it using IBM CPLEX. The model incorporated real SEC scheduling rules, including annual protected rivals, home-and-away balancing requirements, neutral-site games, and conference scheduling requirements. The optimization objective minimized the difference between the strongest and weakest schedules across the conference."
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#baseline-optimization-results",
+    "href": "posts/SEC-project/SEC-project.html#baseline-optimization-results",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "Baseline Optimization Results",
+    "text": "Baseline Optimization Results\nOur optimized scheduling model reduced the projected schedule disparity from 3.20 rating points per game under the published SEC schedule to 2.64 rating points per game. This represented approximately a 17.55% improvement in competitive fairness while maintaining all original SEC scheduling requirements."
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#identifying-a-structural-limitation",
+    "href": "posts/SEC-project/SEC-project.html#identifying-a-structural-limitation",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "Identifying a Structural Limitation",
+    "text": "Identifying a Structural Limitation\nAfter analyzing the optimized results, we discovered that protected annual rivalries accounted for the majority of the remaining scheduling disparity. This finding shifted the focus of the project toward investigating the relationship between scheduling fairness and rivalry preservation."
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#extended-rivalry-analysis",
+    "href": "posts/SEC-project/SEC-project.html#extended-rivalry-analysis",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "Extended Rivalry Analysis",
+    "text": "Extended Rivalry Analysis\nWe expanded the optimization model to allow the scheduling system to choose annual opponents while preserving varying numbers of the SEC’s original rivalry matchups. By experimenting with different preservation requirements, we found that maintaining 18 of the 24 original annual rivalries reduced schedule disparity by approximately 69.2% compared to the optimized baseline. This result demonstrated that substantial fairness improvements could be achieved while still preserving most traditional rivalries."
+  },
+  {
+    "objectID": "posts/SEC-project/SEC-project.html#research-presentation",
+    "href": "posts/SEC-project/SEC-project.html#research-presentation",
+    "title": "Optimizing Competitive Fairness in SEC Football",
+    "section": "Research Presentation",
+    "text": "Research Presentation\n\nThe project combined forecasting, optimization, and sensitivity analysis to evaluate alternative SEC scheduling structures and identify opportunities to improve competitive fairness while preserving conference traditions."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Golf Score Predictor Using Machine Learning\n\n\n\n\n\n\nAlex Espey\n\n\nDec 7, 2026\n\n\n\n\n\n\n\n\n\n\n\nOptimizing Competitive Fairness in SEC Football\n\n\n\n\n\n\nAlex Espey\n\n\nDec 7, 2026\n\n\n\n\n\n\n\n\n\n\n\nData Visualization Project\n\n\n\n\n\n\nAlex Espey\n\n\nMay 1, 2026\n\n\n\n\n\n\nNo matching items"
+  }
+]

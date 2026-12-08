@@ -1,0 +1,26 @@
+{
+  "about.qmd": {
+    "about.html": "5336ff43"
+  },
+  "index.qmd": {
+    "index.html": "a88e7e59"
+  },
+  "posts/post-with-code/index.qmd": {
+    "index.html": "86c3b2e7"
+  },
+  "posts/welcome/index.qmd": {
+    "index.html": "5e1049dc"
+  },
+  "projects.qmd": {
+    "projects.html": "1d11355c"
+  },
+  "resume.qmd": {
+    "resume.html": "2798067c"
+  },
+  "posts/golf-score-predictor/golf-score-predictor.qmd": {
+    "golf-score-predictor.html": "ffc953a2"
+  },
+  "posts/SEC-project/SEC-project.qmd": {
+    "SEC-project.html": "9152a813"
+  }
+}

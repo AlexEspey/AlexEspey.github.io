@@ -1,0 +1,82 @@
+---
+title: "Data Visualization Project"
+author: "Alex Espey"
+date: "2026-05-01"
+categories: [news]
+---
+
+Data Visualization Team Project 
+
+Patterns and Impacts of Instagram Usage 
+
+Shea Rose 
+
+Emeline McDaniel 
+
+Alex Espey 
+
+Damir Ashinov 
+
+Data Set: 
+
+The data set our team used was found on Kaggle. Titled “Social Media User Analysis”, it focused solely on data collected from Instagram users. There was about 1.5 million users that were examined. We used this specific data set to analyze trends and patterns that different users exhibited from 2010-2025. 
+
+1.  Time series graph 
+
+Question:  
+
+Is there a correlation between average number of steps taken by Instagram users over time? 
+
+-   Our team chose this question because we were aware that Instagram users have increased dramatically since its creation in 2010. We wanted to investigate whether the rise in social media engagement has increased or decreased physical activity among its users. 
+
+Excel:  
+
+-   Excel was used to create a time series plot to display the average number of steps recorded from Instagram users per year since the app’s creation in 2010 to 2025. Despite the user base growing rapidly, the time series plot did not display a linear trend. There is volatility to be seen but it is insignificant with the changes ranging 50-100 steps between every year. This led us to conclude that Instagram’s massive growth rate has not impacted the physical activity of its users. 
+
+Power point:  
+
+![](images/clipboard-4191128035.png)
+
+2.  Scatter Plot 
+
+Question:  
+
+Is there a correlation between self-reported happiness and self-perceived stress levels among Instagram users? 
+
+-   Our team found this question interesting to answer because happiness and stress are two fundamental parts of mental health. The data set allowed us to see if Instagram made an impact on overall quality of life. 
+
+Excel: 
+
+-   Excel was utilized to create a scatter plot to show the relationship (if there was one) between self-reported happniess and self perceived stress levels. The scatter plot data along with the trend line showed that there was little relationship between the two being correlated. Which led us to conclude that stress and happiness are two unlinked aspects of mental health in relation to Instagram usage. 
+
+Power Point: 
+
+![](images/clipboard-3973287430.png)
+
+3.  Histogram 
+
+Question:  
+
+What is the statistical distribution of Body Mass Index (BMI) among Instagram users? 
+
+-   This question was interesting to us because this distribution could be used to make marketing decisions. Since Instagram is a Meta company, they can use the distribution when developing new products such as fitness trackers and smart glasses. They can better make their products for a wider range of body types. 
+
+Excel: 
+
+-   We decided to develop a histogram for this question and used excel to make the visual. We started with a copy of our Body mass index column and inserted the histogram. From here we changed the color for the bars and adjusted the bin width for an easier interpretation of the visual. We also removed the border for easier insertion into the power point. After the visual was put onto the slide, we then added axis titles and grouped them with the visual. 
+
+PowerPoint: ![](images/clipboard-3108960426.png)
+
+4.  Bar Chart 
+
+Question:  
+
+Do Individuals with more flexible schedules (such as students or part-time workers) tend to show higher social media interaction?   
+
+-   This question was interesting to us because we wanted to see if a person's job affected how much time they spend on social media per day. We wanted to see the amount of time people spend watching Instagram Reels per day. 
+
+Excel:  
+
+-   Excel was used to make this graph. We got the data for the number of minutes each user spends on Instagram Reels per day. We also got their employment status and put the data into a pivot table. Then we made the graph. 
+
+Power Point: ![](images/clipboard-2697172659.png)
