@@ -3,9 +3,9 @@
     "path": "~/portfolioBS/posts/golf-score-predictor/golf-score-predictor.qmd",
     "project_path": "posts/golf-score-predictor/golf-score-predictor.qmd",
     "type": "quarto_markdown",
-    "hash": "0",
+    "hash": "3077522107",
     "contents": "",
-    "dirty": true,
+    "dirty": false,
     "created": 1796692316536.0,
     "source_on_save": false,
     "relative_order": 9,
@@ -21,11 +21,11 @@
         "rmdVisualModeLocation": "161:0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1796775637,
+    "lastKnownWriteTime": 1796776843,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1796776223240,
+    "last_content_update": 1796776843891,
     "read_only": false,
     "read_only_alternatives": []
 }
