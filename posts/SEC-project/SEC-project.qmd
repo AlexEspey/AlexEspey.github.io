@@ -22,45 +22,45 @@ The project combined predictive modeling, operations research, statistical analy
 
 # Project at a Glance
 
-- 16 SEC Teams
-- 288 Conference Matchups
-- 664 Historical Team-Season Observations
-- 64 Projected Team Strength Ratings
-- Four-Year Planning Horizon
-- Mixed-Integer Optimization Model
+-   16 SEC Teams
+-   288 Conference Matchups
+-   664 Historical Team-Season Observations
+-   64 Projected Team Strength Ratings
+-   Four-Year Planning Horizon
+-   Mixed-Integer Optimization Model
 
 # Skills and Technologies
 
 ## Operations Research
 
-- Mixed-Integer Linear Programming
-- Mathematical Optimization
-- Constraint Modeling
-- Sensitivity Analysis
+-   Mixed-Integer Linear Programming
+-   Mathematical Optimization
+-   Constraint Modeling
+-   Sensitivity Analysis
 
 ## Programming and Software
 
-- Python
-- AMPL
-- IBM CPLEX
-- Google Colab
-- GitHub
+-   Python
+-   AMPL
+-   IBM CPLEX
+-   Google Colab
+-   GitHub
 
 ## Data Science
 
-- Ridge Regression
-- Random Forest Analysis
-- Predictive Modeling
-- Feature Engineering
-- Data Cleaning
+-   Ridge Regression
+-   Random Forest Analysis
+-   Predictive Modeling
+-   Feature Engineering
+-   Data Cleaning
 
 ## Engineering Skills
 
-- Systems Modeling
-- Quantitative Decision Making
-- Forecasting
-- Optimization Under Constraints
-- Technical Documentation
+-   Systems Modeling
+-   Quantitative Decision Making
+-   Forecasting
+-   Optimization Under Constraints
+-   Technical Documentation
 
 # Project Development Process
 
@@ -97,7 +97,6 @@ This project provided one of my first opportunities to apply operations research
 One aspect I found particularly interesting was investigating how annual rivalries affected competitive fairness. The project demonstrated that even a mathematically optimal solution can reveal structural limitations within a system. Discovering that protected opponents were responsible for much of the remaining disparity helped us move beyond our original problem formulation and explore new approaches.
 
 Through this project I gained a much deeper understanding of optimization modeling, forecasting, data analysis, and decision support systems. I also became more confident using mathematical models to support real-world decision making and communicating technical findings to a broader audience.
-
 
 ## Research Presentation
 
