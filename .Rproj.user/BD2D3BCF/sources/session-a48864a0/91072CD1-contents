@@ -1,0 +1,105 @@
+---
+title: "Optimizing Competitive Fairness in SEC Football"
+author: "Alex Espey"
+date: "2026-12-07"
+---
+
+# Project Summary
+
+## Course Information
+
+**Course:** INEG 26103 – Introduction to Operations Research
+
+**University:** University of Arkansas
+
+**Project Partner:** [Owen Schock](https://owenschock.github.io/eportfolio/)
+
+## Project Overview
+
+This project explored whether mathematical optimization could improve competitive fairness in SEC football scheduling. With the SEC expanding to sixteen teams and adopting a nine-game conference schedule, differences in opponent strength and game location create substantial variation in schedule difficulty across teams. Our goal was to develop a four-year scheduling model for the 2026–2029 seasons that minimized these differences while respecting the scheduling requirements established by the SEC.
+
+The project combined predictive modeling, operations research, statistical analysis, and mixed-integer optimization. Historical college football data was used to forecast team strength ratings, which then served as inputs to an optimization model that generated alternative conference scheduling structures.
+
+# Project at a Glance
+
+-   16 SEC Teams
+-   288 Conference Matchups
+-   664 Historical Team-Season Observations
+-   64 Projected Team Strength Ratings
+-   Four-Year Planning Horizon
+-   Mixed-Integer Optimization Model
+
+# Skills and Technologies
+
+## Operations Research
+
+-   Mixed-Integer Linear Programming
+-   Mathematical Optimization
+-   Constraint Modeling
+-   Sensitivity Analysis
+
+## Programming and Software
+
+-   Python
+-   AMPL
+-   IBM CPLEX
+-   Google Colab
+-   GitHub
+
+## Data Science
+
+-   Ridge Regression
+-   Random Forest Analysis
+-   Predictive Modeling
+-   Feature Engineering
+-   Data Cleaning
+
+## Engineering Skills
+
+-   Systems Modeling
+-   Quantitative Decision Making
+-   Forecasting
+-   Optimization Under Constraints
+-   Technical Documentation
+
+# Project Development Process
+
+## Defining the Problem
+
+We began by examining how conference scheduling impacts competitive fairness within the SEC. Although each team plays the same number of conference games, schedules are not equally difficult because opponent quality varies significantly across the conference. The objective of our project was to minimize the difference between the most difficult and least difficult projected schedules over a four-year scheduling cycle.
+
+## Building the Forecasting Model
+
+Before optimization could occur, future team strength ratings had to be estimated. Historical data from the CollegeFootballData API was collected and cleaned using Python. Several forecasting approaches were evaluated, including baseline models, linear regression, ridge regression, and random forests. After testing model performance using out-of-sample validation, ridge regression was selected because it produced the most accurate forecasts.
+
+## Constructing the Optimization Model
+
+Using the projected team strength ratings, we formulated a mixed-integer linear programming model in AMPL and solved it using IBM CPLEX. The model incorporated real SEC scheduling rules, including annual protected rivals, home-and-away balancing requirements, neutral-site games, and conference scheduling requirements. The optimization objective minimized the difference between the strongest and weakest schedules across the conference.
+
+# Key Features and Results
+
+## Baseline Optimization Results
+
+Our optimized scheduling model reduced the projected schedule disparity from 3.20 rating points per game under the published SEC schedule to 2.64 rating points per game. This represented approximately a 17.55% improvement in competitive fairness while maintaining all original SEC scheduling requirements.
+
+## Identifying a Structural Limitation
+
+After analyzing the optimized results, we discovered that protected annual rivalries accounted for the majority of the remaining scheduling disparity. This finding shifted the focus of the project toward investigating the relationship between scheduling fairness and rivalry preservation.
+
+## Extended Rivalry Analysis
+
+We expanded the optimization model to allow the scheduling system to choose annual opponents while preserving varying numbers of the SEC's original rivalry matchups. By experimenting with different preservation requirements, we found that maintaining 18 of the 24 original annual rivalries reduced schedule disparity by approximately 69.2% compared to the optimized baseline. This result demonstrated that substantial fairness improvements could be achieved while still preserving most traditional rivalries.
+
+# Individual Reflection
+
+This project provided one of my first opportunities to apply operations research techniques to a large-scale, real-world scheduling problem. Throughout development I contributed to building and evaluating the optimization model, analyzing scheduling outcomes, and interpreting the results produced by the solver.
+
+One aspect I found particularly interesting was investigating how annual rivalries affected competitive fairness. The project demonstrated that even a mathematically optimal solution can reveal structural limitations within a system. Discovering that protected opponents were responsible for much of the remaining disparity helped us move beyond our original problem formulation and explore new approaches.
+
+Through this project I gained a much deeper understanding of optimization modeling, forecasting, data analysis, and decision support systems. I also became more confident using mathematical models to support real-world decision making and communicating technical findings to a broader audience.
+
+## Research Presentation
+
+![](sec-graph.png)
+
+The project combined forecasting, optimization, and sensitivity analysis to evaluate alternative SEC scheduling structures and identify opportunities to improve competitive fairness while preserving conference traditions.

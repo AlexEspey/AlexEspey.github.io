@@ -1,0 +1,31 @@
+{
+    "id": "91072CD1",
+    "path": "~/portfolioBS/posts/SEC-project/SEC-project.qmd",
+    "project_path": "posts/SEC-project/SEC-project.qmd",
+    "type": "quarto_markdown",
+    "hash": "12845096",
+    "contents": "",
+    "dirty": false,
+    "created": 1796699448320.0,
+    "source_on_save": false,
+    "relative_order": 10,
+    "properties": {
+        "rmdVisualMode": "true",
+        "rmdVisualWrapConfigured": "true",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "103,0",
+        "scrollLine": "0",
+        "docOutlineVisible": "1",
+        "rmdVisualCollapsedChunks": "",
+        "rmdVisualModeLocation": "106:0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1796774530,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1796774530518,
+    "read_only": false,
+    "read_only_alternatives": []
+}
