@@ -9,8 +9,8 @@ date: "2026-12-07"
 ## Team Members
 
 -   Alex Espey
--   [Shea Rose](shearose1.github.io)
--   [Caitlin Bradley](caitlinbradley.github.io)
+-   [Shea Rose](https://shearose1.github.io/shearose1.githubio/)
+-   [Caitlin Bradley](https://caitlinbradley.github.io/)
 
 ## Project Resources
 
